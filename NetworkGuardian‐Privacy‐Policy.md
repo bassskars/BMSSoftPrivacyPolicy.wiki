@@ -34,12 +34,12 @@
   <p>All data transmitted between Network Guardian and cloud services is encrypted in transit using HTTPS/TLS. Sensitive local signing keys or credentials remain strictly on your device and are never sold to third parties.</p>
 
   <h2>5. Data Retention &amp; Deletion</h2>
-  <p>You may delete your records inside the app at any time or request full account and data deletion by emailing <a href="mailto:basss1992@gmail.com">bassskar.s@gmail.com</a> with your app package ID (<code>com.nanosoft.networkguard</code>).</p>
+  <p>You may delete your records inside the app at any time or request full account and data deletion by emailing <a href="mailto:basss1992@gmail.com">basss1992@gmail.com</a> with your app package ID (<code>com.nanosoft.networkguard</code>).</p>
 
   <h2>6. Children's Privacy</h2>
   <p>Network Guardian is not directed to children under 13 and does not knowingly collect personal data from children.</p>
 
   <h2>7. Contact Us</h2>
-  <p>Questions about this Privacy Policy? Contact us at <a href="mailto:basss1992@gmail.com">bassskar.s@gmail.com</a>.</p>
+  <p>Questions about this Privacy Policy? Contact us at <a href="mailto:basss1992@gmail.com">basss1992@gmail.com</a>.</p>
 </body>
 </html>
